@@ -1,1 +1,11 @@
+# Compiled binaries
 *.exe
+
+# .NET / C# build outputs
+bin/
+obj/
+*.dll
+*.pdb
+*.user
+*.suo
+.vs/

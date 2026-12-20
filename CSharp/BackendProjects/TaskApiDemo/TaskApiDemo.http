@@ -1,0 +1,30 @@
+@baseUrl = http://localhost:5000
+
+### Health Check (Minimal API)
+GET {{baseUrl}}/health
+
+### Get All Tasks
+GET {{baseUrl}}/api/tasks
+
+### Get Task by ID
+GET {{baseUrl}}/api/tasks/1
+
+### Create a New Task
+POST {{baseUrl}}/api/tasks
+Content-Type: application/json
+
+{
+  "title": "Test ASP.NET Core endpoints"
+}
+
+### Update Task 1
+PUT {{baseUrl}}/api/tasks/1
+Content-Type: application/json
+
+{
+  "title": "Learn C# Dependency Injection (Done)",
+  "isCompleted": true
+}
+
+### Delete Task 2
+DELETE {{baseUrl}}/api/tasks/2
