@@ -8,6 +8,7 @@ See [AGENTS.md](../../AGENTS.md) for the archiving convention.
 
 ### `CSharp/`
 - [2026-12-20_dotnet-setup-backend-and-cp.md](CSharp/2026-12-20_dotnet-setup-backend-and-cp.md) — .NET 10 SDK setup, `TaskApiDemo` ASP.NET Core backend project, and `CompetitiveProgramming` C# syntax examples.
+- [2026-12-20_taskapidemo-readme-api-docs.md](CSharp/2026-12-20_taskapidemo-readme-api-docs.md) — Updated `TaskApiDemo/README.md` with full API reference and implementation walkthrough.
 
 ### `repo-meta/`
 - [2026-12-20_prompts-archive-and-agents-md.md](repo-meta/2026-12-20_prompts-archive-and-agents-md.md) — Creation of `doc/prompts/` archive structure and root `AGENTS.md`.
