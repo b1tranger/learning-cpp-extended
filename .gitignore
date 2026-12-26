@@ -9,3 +9,7 @@ obj/
 *.user
 *.suo
 .vs/
+
+# Localized .NET installer & scripts
+.net-install-script/
+.net-install-script.zip

@@ -6,6 +6,10 @@ See [AGENTS.md](../../AGENTS.md) for the archiving convention.
 
 ## Index
 
+### `C/`
+- [2026-12-26_c-samples-core-topics.md](C/2026-12-26_c-samples-core-topics.md) — Standalone C11 sample programs in `C/RawCodedProjects/Samples/` covering pointers, structures, memory management, and file handling.
+- [2026-12-27_string-h-and-fopen-mode-qa.md](C/2026-12-27_string-h-and-fopen-mode-qa.md) — Q&A clarifying that `<string.h>` is not needed for `char[]` / `printf("%s")`, and noting the invalid `"t"` mode in `fopen`. ([transcript](C/transcripts/2026-12-27_string-h-and-fopen-mode-qa.jsonl))
+
 ### `CSharp/`
 - [2026-12-20_dotnet-setup-backend-and-cp.md](CSharp/2026-12-20_dotnet-setup-backend-and-cp.md) — .NET 10 SDK setup, `TaskApiDemo` ASP.NET Core backend project, and `CompetitiveProgramming` C# syntax examples.
 - [2026-12-20_taskapidemo-readme-api-docs.md](CSharp/2026-12-20_taskapidemo-readme-api-docs.md) — Updated `TaskApiDemo/README.md` with full API reference and implementation walkthrough.
@@ -13,3 +17,7 @@ See [AGENTS.md](../../AGENTS.md) for the archiving convention.
 
 ### `repo-meta/`
 - [2026-12-20_prompts-archive-and-agents-md.md](repo-meta/2026-12-20_prompts-archive-and-agents-md.md) — Creation of `doc/prompts/` archive structure and root `AGENTS.md`.
+- [2026-12-21_net-install-script-and-scaffolder.md](repo-meta/2026-12-21_net-install-script-and-scaffolder.md) — Gitignored `.net-install-script/` with localized `.NET 10 SDK` installer, batch scaffolding script, and usage guide.
+- [2026-12-27_learning-qa-archiving-rule.md](repo-meta/2026-12-27_learning-qa-archiving-rule.md) — Added `<language>/Learning/` Q&A archiving convention to `AGENTS.md` and archived the C file-handling Q&A under `C/Learning/`.
+- [2026-12-27_archive-after-each-response.md](repo-meta/2026-12-27_archive-after-each-response.md) — Updated `AGENTS.md` to require running archival instructions after every response.
+- [2026-12-27_full-conversation-and-transcript-archiving.md](repo-meta/2026-12-27_full-conversation-and-transcript-archiving.md) — Added create-vs-update guidance for `<language>/Learning/` and full conversation + agent transcript (`transcripts/*.jsonl`) archiving under `doc/prompts/`. ([transcript](repo-meta/transcripts/2026-12-27_c-samples-and-archiving-rules.jsonl))
