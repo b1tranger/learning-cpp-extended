@@ -26,7 +26,7 @@ Learning about what comes after CLI programming in C/C++
   - https://roadmap.sh/forward-deployed-engineer *(client-facing + core engineering)*
 
 ### # purpose
-- OpenGL | OpenGL is fundamentally a C API, meaning its functions can be called directly from a C program. | [Related Repo](https://github.com/b1tranger/learning-gui-client)
+- OpenGL | OpenGL is fundamentally a C API, meaning its functions can be called directly from a C program. | Related Repo: [learning-gui-client](https://github.com/b1tranger/learning-gui-client) , [Computer_Graphics_Lab](https://github.com/b1tranger/Computer_Graphics_Lab), [CGMLabProject_2DGame](https://github.com/b1tranger/CGMLabProject_2DGame)
 - Arduino | Arduino programming involves writing "sketches" in a simplified C/C++ based language using the Arduino Integrated Development Environment (IDE) and uploading them to an Arduino board to control electronic components. The language is designed to be easy for beginners to learn.
 - Game Dev
   - Godot with C++ &larr; [J.E.N.O.V.A](https://github.com/Jenova-Framework/J.E.N.O.V.A) | Projekt J.E.N.O.V.A is a comprehensive series of components for the Godot Engine expanding its capabilities with cutting-edge technologies. It introduces fully-featured C++ scripting within the Godot Editor and allows the use of modern C++ 20/23 standards within the Godot Engine, similar to GDScript/C# | [Related Repo](https://github.com/b1tranger/Game-Development-Journey)
