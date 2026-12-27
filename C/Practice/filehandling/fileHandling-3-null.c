@@ -15,7 +15,9 @@ void alt() {
   // fgets(readVar, 100, fptr);
   //  printf("%s", readVar);       // reads only the first line
 
-  while (fgets(readVar, 100, fptr)) {
+  while (
+      fgets(readVar, 100, fptr)) { // Use sizeof(readVar) instead of 100: Keeps
+                                   // fgets in sync if you ever resize readVar.
 
     printf("%s", readVar); // reads the entire content
   }
