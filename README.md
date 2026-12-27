@@ -22,6 +22,13 @@ Learning about what comes after CLI programming in C/C++
   - https://roadmap.sh/terraform
   - https://roadmap.sh/software-design-architecture
   - https://roadmap.sh/api-design
+- **C# / .NET, Game Dev & Backend:**
+  - https://roadmap.sh/aspnet-core *(ASP.NET Core backend developer roadmap)*
+  - https://roadmap.sh/game-developer *(game dev roadmap: math, physics, engines, shaders, AI)*
+  - https://learn.microsoft.com/dotnet/training/ *(official .NET & C# learning center)*
+  - https://learn.microsoft.com/aspnet/core *(official ASP.NET Core docs)*
+  - https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/index.html *(official Godot C#/.NET scripting guide)*
+  - https://learn.unity.com/pathway/junior-programmer *(Unity Learn Junior Programmer C# pathway)*
 - **Exploration:**
   - https://roadmap.sh/forward-deployed-engineer *(client-facing + core engineering)*
 
@@ -35,6 +42,22 @@ Learning about what comes after CLI programming in C/C++
 - (future) Linux Embedded | Learn how to write C drivers for a Raspberry Pi or BeagleBone. | [Related Repo](https://github.com/b1tranger/learning-linux)
 - (future) Networking | Use C Sockets or Boost.Asio to build a custom web server or a peer-to-peer chat app.
 - System Engineering Career Path | Build from the machine layer upward via [C -> Rust](doc/c-to-rust-roadmap.md), OS/Linux internals, networking, and reliability—bridging low-level systems programming with DevOps/SRE, infrastructure, and resilient architecture design.
+- C# / .NET (Game Dev + Backend) | Shared C# foundation in [`CSharp/`](CSharp/) targeting **Godot (C#/.NET)**, **Unity (C#)**, and **ASP.NET Core** backend APIs.
+
+### # c# track (godot, unity & asp.net core)
+
+This repo's [`CSharp/`](CSharp/) folder runs on `.NET 10 SDK` and builds the shared C# foundation before branching into game engines and web APIs:
+
+- [`CSharp/CompetitiveProgramming/`](CSharp/CompetitiveProgramming/README.md) — Core C# syntax, I/O, strings, collections, sorting/binary search, stacks/queues/BFS, and LINQ/modern C#.
+- [`CSharp/BackendProjects/TaskApiDemo/`](CSharp/BackendProjects/TaskApiDemo/README.md) — ASP.NET Core REST API demo with controllers, models, services, DI, and [`API_DESIGN_BEGINNER_GUIDE.md`](CSharp/BackendProjects/TaskApiDemo/API_DESIGN_BEGINNER_GUIDE.md).
+
+| Target | Core C# Skills Shared | Target-Specific Focus | Key Tools / APIs |
+| :--- | :--- | :--- | :--- |
+| **Godot (C# / .NET)** | OOP, generics, collections, LINQ, events/delegates, async basics | Node-and-scene tree architecture, signals, physics, C# vs. GDScript API differences | Godot .NET edition, `Node`, signals, math (`Vector2`/`Vector3`) |
+| **Unity (C#)** | Same C# foundation + memory/allocation awareness (avoid GC spikes) | Component-based scripting, GameObjects, prefabs, lifecycle (`Awake`/`Start`/`Update`), physics, UI | `MonoBehaviour`, `Rigidbody`, raycasting, coroutines/state machines |
+| **Backend (ASP.NET Core)** | OOP, generics, LINQ, `async`/`await`, `Task`, interfaces & DI | HTTP/REST, middleware, Minimal APIs & Controllers, EF Core/SQL, auth (JWT/OAuth), caching, testing, Docker | ASP.NET Core, EF Core, Dapper, PostgreSQL/SQL Server, Redis, SignalR, xUnit |
+
+*Where they intersect:* Multiplayer and live-service games commonly pair a **Unity or Godot (C#) client** with an **ASP.NET Core backend** for authentication, matchmaking, leaderboards, inventories, and cloud saves.
 
 ### # systems terms comparison
 
