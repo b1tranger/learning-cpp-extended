@@ -37,4 +37,29 @@ void options(const char *inputVar) { // Function definition
 
 ## Key Takeaway
 
-You can define custom functions after `main()` if you place a matching **function prototype** above `main()` so the compiler sees its signature before it's called.
+You can define custom functions after `main()` (or after any caller like `options()`) if you place a matching **function prototype** above the caller so the compiler sees its signature first. Otherwise GCC emits `implicit declaration` errors and `conflicting types` warnings.
+
+---
+
+## Follow-up: Real Compiler Error (`implicit declaration` + missing `;`)
+
+### Question
+
+> `error: implicit declaration of function 'fileAdd' / 'fileClear' / 'fileDel'` and `warning: conflicting types` in `filehandling-4-project.c`, plus `error: expected ';' before 'fclose'` on line 55.
+
+### Explanation
+
+There are only **two** issues causing all of those messages:
+
+1. **Calling functions before declaring them (lines 14, 18, 22 -> 26, 47, 60):**
+   `options()` calls `fileAdd()`, `fileClear()`, and `fileDel()` **before** the compiler reaches their definitions below `options()`. Because C reads top to bottom, GCC rejects them with `implicit declaration` and follows up with `conflicting types` warnings once it sees their real `void` definitions.
+   - **Fix:** Add prototypes at the top of the file (or move those three functions above `options()`):
+     ```c
+     void fileAdd(void);
+     void fileClear(void);
+     void fileDel(void);
+     ```
+2. **Missing semicolon in `fileClear` (line 55):**
+   ```c
+   printf("\n\nFile has been cleared\n\n");
+   ```

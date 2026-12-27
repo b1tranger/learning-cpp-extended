@@ -39,4 +39,35 @@ fclose(fptr);
 
 ## Key Takeaway
 
-Always call `fclose(fptr)` before reassigning `fptr` with another `fopen(...)` (or use `freopen(...)` / an update mode like `"w+"`, `"r+"`, or `"a+"`) to avoid leaked handles and out-of-order buffered writes.
+Always call `fclose(fptr)` before reassigning `fptr` with another `fopen(...)` (or use `freopen(...)` / an update mode like `"w+"`, `"r+"`, or `"a+"`) to avoid leaked handles and out-of-order buffered writes. After calling `fclose(fptr)`, always check `if (fptr != NULL)` **before** calling `fclose(fptr)`, because `fclose` does not reset `fptr` to `NULL` and `fclose(NULL)` is undefined behavior.
+
+---
+
+## Follow-up: Does `fptr` Still Work in `if (fptr != NULL)` After `fclose(fptr)`?
+
+- **Related File(s)**: [filehandling-4-project.c](../Practice/filehandling/filehandling-4-project.c)
+
+### Question
+
+> @[d:\GitHub\[personal]\learning-cpp-extended\C\Practice\filehandling\filehandling-4-project.c:L68] if I use fclose here does fptr work in @[d:\GitHub\[personal]\learning-cpp-extended\C\Practice\filehandling\filehandling-4-project.c:L70-L77]
+
+### Answer & Explanation
+
+It depends on what `fopen` returned:
+
+- **If `fopen` succeeded (`fptr != NULL`):**
+  `fclose(fptr)` closes the file, **but it does NOT set `fptr` to `NULL`**—it leaves a dangling pointer holding the old address. So `if (fptr != NULL)` still evaluates to **true** and calls `options()`. That only appears to work because `options()` (and `fileAdd`/`fileClear`) never touch `main()`'s `fptr`; any file I/O using `fptr` after `fclose(fptr)` would be undefined behavior.
+- **If `fopen` failed (`fptr == NULL`):**
+  Line 68 runs `fclose(NULL)` *before* the `if` check, which is **undefined behavior** and usually crashes before the `else` branch can run.
+
+### Safe pattern
+
+```c
+fptr = fopen("tempFile.md", "w");
+if (fptr != NULL) {
+  fclose(fptr);
+  options();
+} else {
+  printf("No files found");
+}
+```
