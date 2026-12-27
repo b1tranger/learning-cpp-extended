@@ -4,6 +4,9 @@ This directory archives user prompts, conversation context, and agent inference/
 
 See [AGENTS.md](../../AGENTS.md) for the archiving convention.
 
+## Related Roadmaps & Guides
+- [C -> Rust Systems Roadmap](../c-to-rust-roadmap.md) — Practical phase-by-phase roadmap bridging `C/Practice/filehandling` to Rust, OS/Linux fundamentals, and Systems Engineering, with curated `roadmap.sh` links.
+
 ## Index
 
 ### `C/`
