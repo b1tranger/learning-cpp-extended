@@ -11,6 +11,7 @@ Learning about what comes after CLI programming in C/C++
   - https://roadmap.sh/rust
   - https://roadmap.sh/linux
   - https://roadmap.sh/computer-science
+  - https://codecrafters.io/ *(guided build-from-scratch side projects: HTTP server, Redis, Git, DB)*
 - **Core Overlap (DevOps & Architecture Design):**
   - https://roadmap.sh/devops *(start lighter: https://roadmap.sh/devops-beginner)*
   - https://roadmap.sh/system-design
@@ -93,3 +94,9 @@ A focused, zero-bloat order to cover the overlap using only the relevant nodes f
 #### Strategic Career Prep Notes
 - **3-Pillar Approach:** (1) Initiate communication with seniors & communities, (2) maintain consistent competitive programming (CP) practice for problem-solving rigor, and (3) do focused exploration via the [FDE roadmap](https://roadmap.sh/forward-deployed-engineer) *(client-facing + core engineering)* before committing to **one** vertical (e.g., DevOps, Backend, or SQA).
 - **Community Caution:** Use curated wikis (e.g., `r/cscareerquestions/wiki`) alongside peer/senior communities, and filter out market doomerism.
+
+#### Side-Project Framing for Systems Programming
+Source: [`doc/guide/transcripts/DONT_TRY_Systems_Programming_If_transcript.md`](doc/guide/transcripts/DONT_TRY_Systems_Programming_If_transcript.md)
+- **Treat it as a side project, not a quick job track:** Entry-level roles in kernels, OS, and embedded systems are few, deeply specialized, and especially scarce locally—so avoid banking a short-term job hunt solely on systems programming.
+- **It pays off everywhere else:** Building under-the-hood intuition (without leaning on AI) makes you sharper across web, backend, DevOps, and architecture even if you never take a pure systems role.
+- **Skip the blank-editor jump:** Start with scoped, real-world rebuilds (HTTP server, Redis clone, Git, small DB, CLI tools)—e.g., via [CodeCrafters](https://codecrafters.io/)—instead of jumping straight to an OS from scratch.
