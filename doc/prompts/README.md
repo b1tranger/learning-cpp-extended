@@ -8,7 +8,7 @@ See [AGENTS.md](../../AGENTS.md) for the archiving convention.
 
 ### `C/`
 - [2026-12-26_c-samples-core-topics.md](C/2026-12-26_c-samples-core-topics.md) — Standalone C11 sample programs in `C/RawCodedProjects/Samples/` covering pointers, structures, memory management, and file handling.
-- [2026-12-27_string-h-and-fopen-mode-qa.md](C/2026-12-27_string-h-and-fopen-mode-qa.md) — Q&A clarifying that `<string.h>` is not needed for `char[]` / `printf("%s")`, and noting the invalid `"t"` mode in `fopen`. ([transcript](C/transcripts/2026-12-27_string-h-and-fopen-mode-qa.jsonl))
+- [2026-12-27_string-h-and-fopen-mode-qa.md](C/2026-12-27_string-h-and-fopen-mode-qa.md) — Q&A on `<string.h>` vs `<stdio.h>`, `fgets` input, Code Runner terminal mode, PowerShell `-LiteralPath` / Command Prompt profile, and `AGENTS.md` archiving intervals. ([transcript](C/transcripts/2026-12-27_string-h-and-fopen-mode-qa.jsonl))
 
 ### `CSharp/`
 - [2026-12-20_dotnet-setup-backend-and-cp.md](CSharp/2026-12-20_dotnet-setup-backend-and-cp.md) — .NET 10 SDK setup, `TaskApiDemo` ASP.NET Core backend project, and `CompetitiveProgramming` C# syntax examples.

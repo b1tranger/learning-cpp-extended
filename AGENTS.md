@@ -61,7 +61,7 @@ Each markdown record in `doc/prompts/<area>/YYYY-MM-DD_<short-slug>.md` should i
 3. **Agent Inference & Design Decisions**: Key technical choices, trade-offs, and why specific structures or tools were selected.
 4. **Files Created / Modified**: Relative paths to all artifacts.
 5. **Verification**: Exact commands run and observed results (only report checks actually executed).
-6. **Full Conversation & AI Responses**: Complete conversation texts (prompts and full AI responses delivered to the user).
+6. **Full Conversation & AI Responses**: **Verbatim, unabridged** conversation texts — copy every user prompt and every full AI response exactly as shown in the chat (including all code blocks, lists, commands, error snippets, links, and explanations). **Do NOT summarize or paraphrase** turns. When archiving multiple turns at once, retrieve the exact prior messages from the conversation transcript (`transcript.jsonl` / `transcript_full.jsonl`) so nothing is shortened or omitted.
 
 ### Agent Transcript Archiving
 
