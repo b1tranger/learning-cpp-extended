@@ -40,6 +40,35 @@ In `fileHandling-3-null.c`, adding the inline comment pushed the `while (...) {`
   ```
 - **Option 3 — Disable globally** in Settings (`Ctrl + ,`): uncheck **`Editor: Format On Save`**.
 
+---
+
+## Follow-up Question
+
+> @[d:\GitHub\[personal]\learning-cpp-extended\C\Practice\filehandling\fileHandling-3-null.c] added " " between something and else when I save the file
+
+## Follow-up Answer & Explanation
+
+That is the same **`clang-format` 80-column wrap (`BreakStringLiterals: true` in LLVM style)**.
+
+When the original line:
+```c
+  printf("\n\n\t$$$$$$$$$$$$$$\n\nopening something else...\n\n\t$$$$$$$$$$$$$$\n\n");
+```
+went past 80 characters, `clang-format` split the string literal into two adjacent literals across lines:
+```c
+  printf("\n\n\t$$$$$$$$$$$$$$\n\nopening something "
+         "else...\n\n\t$$$$$$$$$$$$$$\n\n");
+```
+
+- **Is the output changed?** **No.** In C, adjacent string literals separated only by whitespace/newlines are **automatically concatenated at compile time**, so it prints `opening something else...` with **no** extra quotes or extra space.
+- **How to stop splitting strings** (in `.clang-format`):
+  ```yaml
+  BasedOnStyle: LLVM
+  BreakStringLiterals: false
+  # or disable wrapping altogether:
+  # ColumnLimit: 0
+  ```
+
 ## Key Takeaway
 
-VS Code's C/C++ extension defaults to `clang-format` (LLVM style) with an 80-column limit, which wraps code and comments past 80 characters on save. Add a `.clang-format` with `ColumnLimit: 0` (or `120`) to stop aggressive line wrapping, or disable `editor.formatOnSave`.
+VS Code's C/C++ extension defaults to `clang-format` (LLVM style) with an 80-column limit and `BreakStringLiterals: true`, which wraps long code, comments, and string literals on save. Adjacent string literals in C concatenate automatically at compile time so program output is unchanged; add `.clang-format` with `ColumnLimit: 0` or `BreakStringLiterals: false` (or turn off `editor.formatOnSave`) to stop it.

@@ -4,8 +4,7 @@
 // fptr = fopen(filename, mode);
 
 void alt() {
-  printf("\n\n\t$$$$$$$$$$$$$$\n\nopening something "
-         "else...\n\n\t$$$$$$$$$$$$$$\n\n");
+  printf("\n\n\t$$$$$$$$$$$$$$\n\nopening something else...\n\n\t$$$$$$$$$$$$$$\n\n");
 
   FILE *fptr;
 
